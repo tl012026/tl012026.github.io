@@ -1,6 +1,5 @@
-title: HOME
+title: Yuchen Le
 description: A personal website ~
 theme: minima
 header_pages:
-  - index.md
   - project.md
