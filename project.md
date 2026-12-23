@@ -21,5 +21,6 @@ permalink: /project/
   </p>
   <p>
     <a href="https://github.com/tl012026/MP5_plus" target="_blank" rel="noopener">View on GitHub</a>
+    <a href="https://github.com/tl012026/tl012026.github.io/assets/CV_Final_Project.pdf" target="_blank" rel="noopener">Project Report</a>
   </p>
 </div>
