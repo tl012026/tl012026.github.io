@@ -14,7 +14,6 @@ permalink: /project/
   <p>
     <a href="https://github.com/tl012026/3DRMFlatIn" target="_blank" rel="noopener">View on GitHub</a>
   </p>
-  
   <h3>Revisiting MP5 for Object Search in Minecraft and AI2-THOR</h3>
   <p>
     Final project for Computer Vision (CSCI-GA 2271). Explore how to improve success 
@@ -22,6 +21,5 @@ permalink: /project/
   </p>
   <p>
     <a href="https://github.com/tl012026/MP5_plus" target="_blank" rel="noopener">View on GitHub</a>
-    <a href="https://github.com/tl012026/MP5_plus" target="_blank" rel="noopener">Project Report</a>
   </p>
 </div>
